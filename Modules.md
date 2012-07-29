@@ -77,7 +77,7 @@ $this->register_option( 'my setting', 'string', array(
 ) );
 
 $this->register_option( 'a_number', 'select', array(
-	'label'       => __( 'Number', 'podlove', 'podlove' ),
+	'label'       => __( 'Number', 'podlove' ),
 	'description' => __( 'Select a number', 'podlove' ),
 	'default'     => 3,
 	'options'     => array( 1 => 'one', 2 => 'two', 3 => 'three' )
