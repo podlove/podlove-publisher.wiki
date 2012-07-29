@@ -70,15 +70,15 @@ Right now there is no documentation on forms. Please look [into the form builder
 <?php
 // register options in load()
 $this->register_option( 'my setting', 'string', array(
-	'label'       => \Podlove\t( 'my setting' ),
-	'description' => \Podlove\t( 'yada yada yada' ),
+	'label'       => __( 'my setting', 'podlove' ),
+	'description' => __( 'yada yada yada', 'podlove' ),
 	'default'     => 'A sensible default',
 	'html'        => array( 'class' => 'regular-text' )
 ) );
 
 $this->register_option( 'a_number', 'select', array(
-	'label'       => \Podlove\t( 'Number' ),
-	'description' => \Podlove\t( 'Select a number' ),
+	'label'       => __( 'Number', 'podlove', 'podlove' ),
+	'description' => __( 'Select a number', 'podlove' ),
 	'default'     => 3,
 	'options'     => array( 1 => 'one', 2 => 'two', 3 => 'three' )
 ) );
