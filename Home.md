@@ -1,6 +1,7 @@
 Welcome to the Podlove Publisher wiki!
 
 Available Documentation:
+* [[Available Shortcodes|Shortcodes]]
 * [[Code Style Guide|Code Style Guide]]
 * [[How to create a Publisher Module|Modules]]
 
