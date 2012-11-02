@@ -12,3 +12,8 @@ Access raw episode data:
 - `[podlove-episode-slug]`
 - `[podlove-episode-duration]`
 - `[podlove-episode-chapters]`
+
+Contributors module:
+
+- `[podlove-contributors]` Lists all contributors.
+- `[podlove-contributors separator=", "]`
