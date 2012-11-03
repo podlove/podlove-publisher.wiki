@@ -13,7 +13,18 @@ Access raw episode data:
 - `[podlove-episode-duration]`
 - `[podlove-episode-chapters]`
 
-Contributors module:
+### Contributors module
 
-- `[podlove-contributors]` Lists all contributors.
-- `[podlove-contributors separator=", "]`
+`[podlove-contributors]` Lists all contributors.
+
+**Parameters**
+- separator: (optional) Default: ", "
+
+### Episode templates
+
+`[podlove-template title="Template Title"]` Renders configured episode template.
+
+**Parameters**
+
+- title: (required) Title of template to render.
+- autop: (optional) Wraps blocks of text in p tags. 'yes' or 'no'. Default: 'yes'
