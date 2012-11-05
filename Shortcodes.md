@@ -5,7 +5,7 @@ Use these in an episode post:
 - `[podlove-episode-downloads]`: Display download buttons for all available formats.
 - `[podlove-web-player]`: Display a web player.
 
-### Episode Data
+## Episode Data
 
 `[podlove-episode-data field="..."]` displays the fields data.
 
@@ -25,7 +25,7 @@ subtitle, summary, slug, duration, chapters
 
 `[podlove-episode-chapters]` *deprecated! use [podlove-episode-data field="chapters"]*
 
-### Podcast Data
+## Podcast Data
 
 `[podlove-podcast-data field="..."]` displays the fields data.
 
@@ -37,14 +37,14 @@ publisher_name, publisher_url, license_name, license_url, keywords, explicit,
 label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length, language
 ```
 
-### Contributors module
+## Contributors module
 
 `[podlove-contributors]` Lists all contributors.
 
 **Parameters**
 - separator: (optional) Default: ", "
 
-### Episode templates
+## Episode templates
 
 `[podlove-template title="Template Title"]` Renders configured episode template.
 
