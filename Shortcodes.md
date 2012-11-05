@@ -5,15 +5,27 @@ Use these in an episode post:
 - `[podlove-episode-downloads]`: Display download buttons for all available formats.
 - `[podlove-web-player]`: Display a web player.
 
-Access raw episode data:
+### Episode Data
 
-- `[podlove-episode-subtitle]`
-- `[podlove-episode-summary]`
-- `[podlove-episode-slug]`
-- `[podlove-episode-duration]`
-- `[podlove-episode-chapters]`
+`[podlove-episode-data field="..."]` displays the fields data.
 
-Access raw podcast data:
+**Parameters**
+- field: (required) Name of the data field. Possible values:
+```
+subtitle, summary, slug, duration, chapters
+```
+
+`[podlove-episode-subtitle]` *deprecated! use [podlove-episode-data field="subtitle"]*
+
+`[podlove-episode-summary]` *deprecated! use [podlove-episode-data field="summary"]*
+
+`[podlove-episode-slug]` *deprecated! use [podlove-episode-data field="slug"]*
+
+`[podlove-episode-duration]` *deprecated! use [podlove-episode-data field="duration"]*
+
+`[podlove-episode-chapters]` *deprecated! use [podlove-episode-data field="chapters"]*
+
+### Podcast Data
 
 `[podlove-podcast-data field="..."]` displays the fields data.
 
