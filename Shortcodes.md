@@ -18,7 +18,12 @@ Access raw podcast data:
 `[podlove-podcast-data field="..."]` displays the fields data.
 
 **Parameters**
-- field: (required) Name of the data field. Possible values: `title, slug, subtitle, cover_image, summary, author_name, owner_name, owner_email, publisher_name, publisher_url, license_name, license_url, keywords, explicit, label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length, language`
+- field: (required) Name of the data field. Possible values:
+```
+title, slug, subtitle, cover_image, summary, author_name, owner_name, owner_email,
+publisher_name, publisher_url, license_name, license_url, keywords, explicit,
+label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length, language
+```
 
 ### Contributors module
 
