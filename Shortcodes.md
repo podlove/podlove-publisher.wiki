@@ -7,7 +7,7 @@ Use these in an episode post:
 
 ## Episode Data
 
-`[podlove-episodefield="..."]` displays the fields data.
+`[podlove-episode field="..."]` displays the fields data.
 
 **Parameters**
 - field: (required) Name of the data field. Possible values:
