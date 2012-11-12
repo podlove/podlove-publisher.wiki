@@ -12,7 +12,7 @@ Use these in an episode post:
 **Parameters**
 - field: (required) Name of the data field. Possible values:
 ```
-subtitle, summary, slug, duration, chapters
+subtitle, summary, slug, duration, chapters, image
 ```
 
 `[podlove-episode-subtitle]` *deprecated! use [podlove-episode-data field="subtitle"]*
