@@ -15,6 +15,8 @@ Use these in an episode post:
 subtitle, summary, slug, duration, chapters, image
 ```
 
+- format: (optional) used by `duration` field. Possible values: `full`, `HH:MM:SS`
+
 `[podlove-episode-subtitle]` *deprecated! use [podlove-episode-data field="subtitle"]*
 
 `[podlove-episode-summary]` *deprecated! use [podlove-episode-data field="summary"]*
