@@ -17,15 +17,15 @@ subtitle, summary, slug, duration, chapters, image
 
 - format: (optional) used by `duration` field. Possible values: `full`, `HH:MM:SS`. Default: `HH:MM:SS`
 
-`[podlove-episode-subtitle]` *deprecated! use [podlove-episode-data field="subtitle"]*
+`[podlove-episode-subtitle]` *deprecated! use [podlove-episode field="subtitle"]*
 
-`[podlove-episode-summary]` *deprecated! use [podlove-episode-data field="summary"]*
+`[podlove-episode-summary]` *deprecated! use [podlove-episode field="summary"]*
 
-`[podlove-episode-slug]` *deprecated! use [podlove-episode-data field="slug"]*
+`[podlove-episode-slug]` *deprecated! use [podlove-episode field="slug"]*
 
-`[podlove-episode-duration]` *deprecated! use [podlove-episode-data field="duration"]*
+`[podlove-episode-duration]` *deprecated! use [podlove-episode field="duration"]*
 
-`[podlove-episode-chapters]` *deprecated! use [podlove-episode-data field="chapters"]*
+`[podlove-episode-chapters]` *deprecated! use [podlove-episode field="chapters"]*
 
 ## Podcast Data
 
