@@ -12,7 +12,7 @@ Use these in an episode post:
 **Parameters**
 - field: (required) Name of the data field. Possible values:
 ```
-subtitle, summary, slug, duration, chapters, image
+title, subtitle, summary, slug, duration, chapters, image
 ```
 
 - format: (optional) used by `duration` field. Possible values: `full`, `HH:MM:SS`. Default: `HH:MM:SS`
