@@ -11,8 +11,6 @@ Available Documentation:
 
 Right now, these have to be inserted manually via so calles shortcodes. They are `[podlove-web-player]` and `[podlove-episode-downloads]`.
 
-There are compatibility issues with the "Jetpack" plugin. If you use it, you might need to turn it off.
-
 ### A Feed link directs me to a Blog page — What did I do wrong?
 
 Nothing :) Go to `Settings > Permalinks`, hit save and try again.
