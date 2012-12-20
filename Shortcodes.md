@@ -49,7 +49,9 @@ label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length
 
 ## Episode templates
 
-`[podlove-template title="Template Title"]` Renders configured episode template.
+`[podlove-template id="Template Title"]` Renders configured episode template.
+
+`[podlove-template title="..."]` is *deprecated! use `[podlove-template id="..."]`*
 
 **Parameters**
 
