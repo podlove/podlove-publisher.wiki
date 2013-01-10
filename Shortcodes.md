@@ -2,7 +2,8 @@
 
 Use these in an episode post:
 
-- `[podlove-episode-downloads]`: Display download buttons for all available formats.
+- `[podlove-episode-downloads]`: Display downloads in a dropdown menu.
+- `[podlove-episode-downloads style="buttons"]` : Display download buttons for all available formats.
 - `[podlove-web-player]`: Display a web player.
 
 ## Episode Data
