@@ -56,5 +56,5 @@ label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length
 
 **Parameters**
 
-- title: (required) Title of template to render.
+- id: (required) Title of template to render.
 - autop: (optional) Wraps blocks of text in p tags. 'yes' or 'no'. Default: 'yes'
