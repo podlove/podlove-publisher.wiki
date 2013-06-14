@@ -27,3 +27,6 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Die Spielbälle](http://die-spielbaelle.de)
 * [die Vorleserey](http://vorleserey.de)
 * [Schall und Rauch](http://schallrauch.hoersuppe.de)
+* [Erscheinungsraum](http://erscheinungsraum.de)
+* [Wostkinder](http://wostkinder.de)
+* [Denktagebuch](http://denktagebuch.de)
