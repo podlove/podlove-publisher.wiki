@@ -20,3 +20,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [KonScience](http://www.konscience.de/)
 * [open-dev /audio] (http://open-dev.de/)
 * [Serienabfertigung] (http://serienabfertigung.de/)
+* [Die Quasselstrippen](http://die-quasselstrippen.de)
+* [Eingeladen](http://eingeladen-feature.de)
+* [Die Strömung](http://die-strömung.de)
+* [Die Spielbälle](http://die-spielbaelle.de)
