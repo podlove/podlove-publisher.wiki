@@ -14,3 +14,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Die Sondersendung](http://die-sondersendung.de/)
 * [Bundesradio](http://bundesradio.de/)
 * [Webciety 01Podcast](http://metaebene.me/01podcast/)
+* [Nerdhört](http://nerdhoert.de)
