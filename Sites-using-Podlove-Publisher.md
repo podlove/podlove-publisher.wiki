@@ -33,3 +33,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Trollfunk](http://trollfunk.de)
 * [Spoiler Alert](http://spoileralert.bildungsangst.de)
 * [Troja Alert](http://trojaalert.bildungsangst.de)
+* [Staatsbürgerkunde](http://www.staatsbuergerkunde-podcast.de)
