@@ -17,3 +17,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Nerdhört](http://nerdhoert.de)
 * [Geschichten aus der Dose](http://geschichtendose.de)
 * [Banalarama](http://banalarama.de)
+* [KonScience](http://www.konscience.de/)
