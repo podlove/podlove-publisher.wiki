@@ -25,3 +25,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Die Strömung](http://die-strömung.de)
 * [Jagdfunk](http://jagdfunk.de)
 * [Die Spielbälle](http://die-spielbaelle.de)
+* [die Vorleserey](http://vorleserey.de)
+* [Schall und Rauch](http://schallrauch.hoersuppe.de)
