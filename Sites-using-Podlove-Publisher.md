@@ -38,3 +38,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [daily podkasten] (http://daily.podkasten.com)
 * [Robotiklabor] (http://www.robotiklabor.de)
 * [Sollte interessieren] (http://interest.pavo.uberspace.de/wordpress/)
+* [T3Bits - TYPO3 Podcast] (http://t3bits.de/)
