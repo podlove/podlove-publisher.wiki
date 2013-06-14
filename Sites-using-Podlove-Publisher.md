@@ -9,6 +9,7 @@ German Podcasts
 
 * [Logbuch:Netzpolitik](http://logbuch-netzpolitik.de/)
 * [Die Gesellschafter](http://metaebene.me/diegesellschafter/)
-* [01Podcast](http://metaebene.me/01podcast/)
 * [Der Lautsprecher](http://der-lautsprecher.de/)
 * [Raumzeit](http://raumzeit-podcast.de/)
+* [Die Sondersendung](http://die-sondersendung.de/)
+* [Webciety 01Podcast](http://metaebene.me/01podcast/)
