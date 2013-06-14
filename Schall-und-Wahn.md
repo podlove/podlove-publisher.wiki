@@ -1,1 +1,0 @@
-[Schall und Wahn](http://soundandfury.de)
