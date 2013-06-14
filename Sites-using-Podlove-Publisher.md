@@ -23,4 +23,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Die Quasselstrippen](http://die-quasselstrippen.de)
 * [Eingeladen](http://eingeladen-feature.de)
 * [Die Strömung](http://die-strömung.de)
+* [Jagdfunk](http://jagdfunk.de)
 * [Die Spielbälle](http://die-spielbaelle.de)
