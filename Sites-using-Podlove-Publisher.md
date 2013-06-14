@@ -4,6 +4,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 ##English Podcasts
 
 * [Newz of the World](http://newz-of-the-world.com)
+* [T3Bits (German and Englisch)] (http://t3bits.de/)
 
 ##German Podcasts
 
@@ -38,4 +39,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [daily podkasten] (http://daily.podkasten.com)
 * [Robotiklabor] (http://www.robotiklabor.de)
 * [Sollte interessieren] (http://interest.pavo.uberspace.de/wordpress/)
-* [T3Bits - TYPO3 Podcast] (http://t3bits.de/)
+* [T3Bits (deutsch und englisch)] (http://t3bits.de/)
