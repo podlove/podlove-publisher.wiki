@@ -1,1 +1,0 @@
-Code should be written following the [WordPress Coding Standards](http://codex.wordpress.org/WordPress_Coding_Standards).
