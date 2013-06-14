@@ -15,3 +15,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Bundesradio](http://bundesradio.de/)
 * [Webciety 01Podcast](http://metaebene.me/01podcast/)
 * [Nerdhört](http://nerdhoert.de)
+* [Geschichten aus der Dose](http://geschichtendose.de)
+* [Banalarama](http://banalarama.de)
