@@ -3,12 +3,12 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 
 English Podcasts
 
-* http://newz-of-the-world.com
+* (Newz of the World](http://newz-of-the-world.com)
 
 German Podcasts
 
-* http://logbuch-netzpolitik.de/
-* http://metaebene.me/diegesellschafter/
-* http://metaebene.me/01podcast/
-* http://der-lautsprecher.de/
-* http://raumzeit-podcast.de/
+* [Logbuch:Netzpolitik](http://logbuch-netzpolitik.de/)
+* [Die Gesellschafter](http://metaebene.me/diegesellschafter/)
+* [01Podcast](http://metaebene.me/01podcast/)
+* [Der Lautsprecher](http://der-lautsprecher.de/)
+* [Raumzeit](http://raumzeit-podcast.de/)
