@@ -3,7 +3,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 
 English Podcasts
 
-* (Newz of the World](http://newz-of-the-world.com)
+* [Newz of the World](http://newz-of-the-world.com)
 
 German Podcasts
 
