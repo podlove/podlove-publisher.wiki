@@ -36,3 +36,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Staatsbürgerkunde](http://www.staatsbuergerkunde-podcast.de)
 * [Schall und Wahn](http://soundandfury.de)
 * [daily podkasten] (http://daily.podkasten.com)
+* [Robotiklabor] (http://www.robotiklabor.de)
