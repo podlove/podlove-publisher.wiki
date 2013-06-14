@@ -37,3 +37,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Schall und Wahn](http://soundandfury.de)
 * [daily podkasten] (http://daily.podkasten.com)
 * [Robotiklabor] (http://www.robotiklabor.de)
+* [Sollte interessieren] (http://interest.pavo.uberspace.de/wordpress/)
