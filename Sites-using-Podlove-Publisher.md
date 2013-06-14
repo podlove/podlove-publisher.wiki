@@ -1,11 +1,11 @@
 Are you using Podlove Publisher for your podcast on your website? We'd love to hear about you. Why not add your site to this ever-growing list of podcast who have joined the Podlove bandwagon.
 
 
-English Podcasts
+##English Podcasts
 
 * [Newz of the World](http://newz-of-the-world.com)
 
-German Podcasts
+##German Podcasts
 
 * [Logbuch:Netzpolitik](http://logbuch-netzpolitik.de/)
 * [Die Gesellschafter](http://metaebene.me/diegesellschafter/)
