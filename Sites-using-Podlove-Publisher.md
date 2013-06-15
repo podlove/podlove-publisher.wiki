@@ -40,3 +40,6 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Robotiklabor] (http://www.robotiklabor.de)
 * [Sollte interessieren] (http://interest.pavo.uberspace.de/wordpress/)
 * [Stimmen der Kulturwissenschaften] (http://stimmen.univie.ac.at)
+* [Einschlafen Podcast] (http://einschlafen-podcast.de)
+* [Pubkameraden] (http://www.pubkameraden.de)
+* [Klogschieters] (http://www.klogschieters.de)
