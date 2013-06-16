@@ -44,3 +44,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Pubkameraden] (http://www.pubkameraden.de)
 * [Klogschieters] (http://www.klogschieters.de)
 * [ZwangsCHast] (http://www.zwangschast.ch)
+* [XTalkCast] (http://www.x-t-c.at)
