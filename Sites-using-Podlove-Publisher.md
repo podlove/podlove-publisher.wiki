@@ -45,3 +45,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 * [Klogschieters] (http://www.klogschieters.de)
 * [ZwangsCHast] (http://www.zwangschast.ch)
 * [XTalkCast] (http://www.x-t-c.at)
+* [CoffeeClash] (http://coffeeclash.de)
