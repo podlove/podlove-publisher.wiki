@@ -49,3 +49,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Sendungsbewusstsein](http://sendungsbewusstsein.info/)
 1. [Der Resonator](https://resonator-podcast.de)
 1. [NerdTime](http://www.nerdtime.de)
+1. [Datenschleuder](http://datenschleuder.at/)
+1. [The Mentally Insane](http://thementallyinsane.at/)
