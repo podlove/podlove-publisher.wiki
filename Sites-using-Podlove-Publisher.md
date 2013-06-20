@@ -5,6 +5,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 
 1. [Newz of the World](http://newz-of-the-world.com)
 1. [T3Bits (German and English alternating)] (http://t3bits.de/)
+1. [Radio Spaetkauf - The Berlin Podcast] (http://radiospaetkauf.com)
 
 ##German Podcasts
 
