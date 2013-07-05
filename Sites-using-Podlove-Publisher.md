@@ -60,3 +60,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Textlastig: Text-Adventure Podcast](http://textlastig.com)
 1. [mobileMacs](http://mobilemacs.de/)
 1. [Open Science Radio](http://www.openscienceradio.de/)
+1. [Phonolog](http://www.phonolog.fm/)
+1. [Explorism](http://www.scientists-in-progress.org/)
