@@ -63,3 +63,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Phonolog](http://www.phonolog.fm/)
 1. [Explorism](http://www.scientists-in-progress.org/)
 1. [skrupulös](http://skrupuloes.de/)
+1. [Transiente Sichten](http://www.transiente-sichten.de/)
