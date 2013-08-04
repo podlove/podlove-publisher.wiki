@@ -65,3 +65,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [skrupuloes](http://skrupuloes.de/)
 1. [Transiente Sichten](http://www.transiente-sichten.de/)
 1. [Lebercast](http://lebercast.binary-kitchen.de)
+1. [Brandung](http://brandung.aquila.uberspace.de/wp/)
