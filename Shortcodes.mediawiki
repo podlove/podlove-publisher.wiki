@@ -48,6 +48,8 @@ label, episode_prefix, media_file_base_uri, uri_delimiter, episode_number_length
 **Parameters**
 - separator: (optional) Default: ", "
 
+'[podlove-contributor-list]' Table with all contributors
+
 ## Episode templates
 
 `[podlove-template id="Template Title"]` Renders configured episode template.
