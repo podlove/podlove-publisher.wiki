@@ -68,3 +68,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Brandung](http://brandung.aquila.uberspace.de/wp/)
 1. [UISprech](http://UISprech.de)
 1. [almost4fun](http://www.almost4fun.de)
+1. [Bildbeurteilung (Video)](http://www.bildbeurteilung.de)
