@@ -5,6 +5,7 @@ Available Documentation:
 * [[Code Style Guide|Code Style Guide]]
 * [[How to create a Publisher Module|Modules]]
 * [[Sites using Podlove Publisher]]
+* [[User Documentation]]
 
 ## FAQ
 
