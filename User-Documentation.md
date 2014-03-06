@@ -1,3 +1,6 @@
+# Configuration in Wordpress Multisite Environments
+PPP works with Multisite Environments. It is important to deactivate PPP for the whole network. Tu configure and use PPP for a Blog, activate it in the Blogs dashboard before configuring.
+
 # Expert Settings
 ## Redirects
 Switches your Feed-URLs from a Source URL to a Destination URL (i.e. from/to Feedburner) without loosing subscribers. 
