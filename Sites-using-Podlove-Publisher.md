@@ -26,6 +26,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Eingeladen](http://eingeladen-feature.de)
 1. [Die Strömung](http://die-strömung.de)
 1. [Jagdfunk](http://jagdfunk.de)
+1. [Jagdlogbuch](http://jagdlogbuch.de)
 1. [Die Spielbälle](http://die-spielbaelle.de)
 1. [die Vorleserey](http://vorleserey.de)
 1. [Schall und Rauch](http://schallrauch.hoersuppe.de)
