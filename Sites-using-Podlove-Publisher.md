@@ -72,3 +72,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Bildbeurteilung (Video)](http://www.bildbeurteilung.de)
 1. [P-Tronic Cast] (http://www.pierewoehl.de)
 1. [Das Knistern] (http://dasknistern.de)
+1. [Schwarmtaler] (http://www.schwarmtaler.de)
