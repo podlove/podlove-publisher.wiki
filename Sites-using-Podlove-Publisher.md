@@ -7,7 +7,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [T3Bits (German and English alternating)] (http://t3bits.de/)
 1. [Radio Spaetkauf - The Berlin Podcast] (http://radiospaetkauf.com)
 
-##Esperanto Podcastas
+##Esperanto Podcasts
 1. [kern.punkto](http://kern.punkto.info)
 
 ##German Podcasts
