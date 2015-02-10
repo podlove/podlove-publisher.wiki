@@ -1,4 +1,4 @@
-Are you using Podlove Publisher for your podcast on your website? We'd love to hear about you. Why not add your site to this ever-growing list of podcast who have joined the Podlove bandwagon.
+Are you using Podlove Publisher for your podcast on your website? We'd love to hear about you. Why not add your site to this ever-growing list of podcasts who have joined the Podlove bandwagon.
 
 
 ##English Podcasts
