@@ -84,3 +84,5 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [altersweise](http://altersweise.net/)
 1. [Komfortrauschen](http://komfortrauschen.com)
 1. [RadioOSM](http://podcast.openstreetmap.de)
+1. [Der Stammtisch](http://derstammtisch.de)
+1. [Die Zettelwirtschaft](http://diezettelwirtschaft.net)
