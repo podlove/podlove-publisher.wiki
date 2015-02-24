@@ -87,3 +87,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Der Stammtisch](http://derstammtisch.de)
 1. [Die Zettelwirtschaft](http://diezettelwirtschaft.net)
 1. [Webgeplapper](http://webgeplapper.de)
+1. [lifebeat podcast](http://lifebeat-podcast.de)
