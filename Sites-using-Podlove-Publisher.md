@@ -93,3 +93,4 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Neues vom Gemüsebalkon](http://balkon.acrux.uberspace.de/)
 1. [TripleTwenty](http://tripletwenty.net/)
 1. [Nerdic Talking](http://nerdic-talking.fm/)
+1. [Auf Distanz](http://aufdistanz.de/)
