@@ -45,6 +45,7 @@ Are you using Podlove Publisher for your podcast on your website? We'd love to h
 1. [Schall und Wahn](http://soundandfury.de)
 1. [daily podkasten] (http://daily.podkasten.com)
 1. [Robotiklabor] (http://www.robotiklabor.de)
+1. [Reich & Knapp] (http://reichundknapp.de)
 1. [Sollte interessieren] (http://interest.pavo.uberspace.de/wordpress/)
 1. [Stimmen der Kulturwissenschaften] (http://stimmen.univie.ac.at)
 1. [Einschlafen Podcast] (http://einschlafen-podcast.de)
