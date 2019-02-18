@@ -64,7 +64,7 @@ Available input types:
 * radio
 * image
 
-Right now there is no documentation on forms. Please look [into the form builder file](https://github.com/eteubert/podlove/blob/master/lib/form/input/builder.php) for possible arguments.
+Right now there is no documentation on forms. Please look [into the form builder file](https://github.com/podlove/podlove-publisher/blob/master/lib/form/input/builder.php) for possible arguments.
 
 ```php
 <?php
